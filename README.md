@@ -16,6 +16,8 @@ Ward-Beck Systems M451, 1976|9. Wiki page: [M451 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [12 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1977 - M451 - Talkback Module.pdf](MANUALS/1977%20-%20M451%20-%20Talkback%20Module.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
