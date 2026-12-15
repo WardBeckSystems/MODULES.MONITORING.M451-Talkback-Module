@@ -173,10 +173,10 @@ From LaDon’s Vintage
 
 Where old signal paths still echo.
 
-![M451 - Talkback Module - 198271876267 - 01.jpg](<M451 - Talkback Module - 198271876267 - 01.jpg>)
-![M451 - Talkback Module - 198271876267 - 02.jpg](<M451 - Talkback Module - 198271876267 - 02.jpg>)
-![M451 - Talkback Module - 198271876267 - 03.jpg](<M451 - Talkback Module - 198271876267 - 03.jpg>)
-![M451 - Talkback Module - 198271876267 - 04.jpg](<M451 - Talkback Module - 198271876267 - 04.jpg>)
-![M451 - Talkback Module - 198271876267 - 05.jpg](<M451 - Talkback Module - 198271876267 - 05.jpg>)
-![M451 - Talkback Module - 198271876267 - 06.jpg](<M451 - Talkback Module - 198271876267 - 06.jpg>)
-![M451 - Talkback Module - 198271876267 - 07.jpg](<M451 - Talkback Module - 198271876267 - 07.jpg>)
+![M451 - Talkback Module - 198271876267 - 01.jpg](<198271876267 - 01.jpg>)
+![M451 - Talkback Module - 198271876267 - 02.jpg](<198271876267 - 02.jpg>)
+![M451 - Talkback Module - 198271876267 - 03.jpg](<198271876267 - 03.jpg>)
+![M451 - Talkback Module - 198271876267 - 04.jpg](<198271876267 - 04.jpg>)
+![M451 - Talkback Module - 198271876267 - 05.jpg](<198271876267 - 05.jpg>)
+![M451 - Talkback Module - 198271876267 - 06.jpg](<198271876267 - 06.jpg>)
+![M451 - Talkback Module - 198271876267 - 07.jpg](<198271876267 - 07.jpg>)

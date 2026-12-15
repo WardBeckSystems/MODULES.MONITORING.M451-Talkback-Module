@@ -9,4 +9,4 @@ _Ward Beck Sytems M451 , M 4-137 Board W/2 Beyer Dynamic Mic Transformers_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/156064455420
 
-![M451 - Talkback Module - 156064455420 - 01.jpg](<M451 - Talkback Module - 156064455420 - 01.jpg>)
+![M451 - Talkback Module - 156064455420 - 01.jpg](<156064455420 - 01.jpg>)
