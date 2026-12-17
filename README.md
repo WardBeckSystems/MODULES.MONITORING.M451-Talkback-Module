@@ -18,6 +18,8 @@ Ward-Beck Systems M451, 1976|9. Wiki page: [M451 on WBSps.ca](https://wardbecksy
 
 **For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1977 - M451 - Talkback Module.pdf](MANUALS/1977%20-%20M451%20-%20Talkback%20Module.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
